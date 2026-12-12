@@ -35,7 +35,6 @@ Every file is listed in [MANIFEST.tsv](MANIFEST.tsv) with its size and SHA-256. 
 
 These files are over GitHub's 100 MB limit; get them from OpenGameArt:
 
-- `itembot-high-poly-sculpture/itembot.blend/itembot.blend` (684.2 MB), from [Itembot [high-poly sculpture]](https://opengameart.org/content/itembot-high-poly-sculpture)
 - `mars-3d-model-exaggerated-multiple-textures/Mars/Mars.blend` (358.3 MB), from [Mars 3D model (exaggerated, multiple textures)](https://opengameart.org/content/mars-3d-model-exaggerated-multiple-textures)
 
 ---
